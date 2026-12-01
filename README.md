@@ -1,6 +1,6 @@
 <h1 align="center">Lucas Sodré</h1>
 <p align="center">
-  <b>Desenvolvedor Full Stack · Fundador da sodree dev.</b><br/>
+  <b>Desenvolvedor Full Stack</b><br/>
   Sites, sistemas e automações de ponta a ponta — com suporte técnico e audiovisual na bagagem.<br/>
   📍 Rio de Janeiro, Brasil · 🎓 ADS (em fase de conclusão)
 </p>
@@ -9,7 +9,7 @@
 
 ## 👋 Sobre mim
 
-Fundei a **sodree dev.**, onde atendo pequenas e médias empresas do levantamento de necessidades até a entrega e o suporte pós-entrega: identidade visual, sites institucionais, sistemas internos (CRM/ERP) e automação de processos.
+Desenvolvo, de ponta a ponta, sites institucionais, lojas virtuais e sistemas internos (CRM/ERP) para pequenas e médias empresas, do levantamento de necessidades até a entrega e o suporte pós-entrega, com automação de processos.
 
 Antes disso, trabalhei como **Assistente Técnico de TI e Dados na Prefeitura de Niterói** (2021–2023), com suporte, redes e banco de dados. Também tenho experiência com **áudio, vídeo, transmissões ao vivo e videoconferência** (OBS, Premiere, DaVinci, Audition), e uma base sólida de **qualidade de software** (Cypress, Robot Framework, Postman).
 
@@ -55,4 +55,4 @@ Antes disso, trabalhei como **Assistente Técnico de TI e Dados na Prefeitura de
 
 ## 📫 Vamos conversar?
 
-Abra uma conversa pelo [agendamento de reunião da sodree dev.](https://formulario-de-agendamento-sod-tech.vercel.app) ou me siga aqui no GitHub.
+Abra uma conversa pelo [agendamento de reunião](https://formulario-de-agendamento-sod-tech.vercel.app) ou me siga aqui no GitHub.
